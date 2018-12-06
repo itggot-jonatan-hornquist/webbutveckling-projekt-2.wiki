@@ -1,0 +1,2 @@
+- 06/12/2018
+Idag så har jag ritat ut 2 stycken papperskissar för både mobil och desktop versioner av sidan. Skissarna är inte så detaljrika än och är för det mesta former, men de flesta detaljerna läggs till då de digitala skissarna färdigställs.
