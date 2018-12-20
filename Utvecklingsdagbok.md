@@ -1,2 +1,5 @@
 - 06/12/2018
 Idag så har jag ritat ut 2 stycken papperskissar för både mobil och desktop versioner av sidan. Skissarna är inte så detaljrika än och är för det mesta former, men de flesta detaljerna läggs till då de digitala skissarna färdigställs.
+
+- 20/12/2018
+Idag så har jag satt upp den site-relaterade mapp strukturen med Sass och ERB funktionalitet. Jag har också fixat med layout html fil samt strukturerat upp huvud html-sidan enligt skisserna. Jag är dessutom i stort sett klar med den grundläggande CSS-en för sidan. Slutligen så har jag också lagt till enkel Javascript för att få en ruta att komma ut när en låda trycks på, har också skelett-kod för att ta bort lådan senare, behöver vara fixa med onclick-eventet som triggar det.
