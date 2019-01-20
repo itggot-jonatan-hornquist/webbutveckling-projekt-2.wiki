@@ -1,3 +1,6 @@
+- 17/1/2019
+Idag så har jag ändrat Javascripten för textbox elementet för att enkelt kunna lägga till och byta bilder på HTML-dokumentet utan att behöva skapa nya textbox element. Jag har också börjat göra sidan mer vänligt för desktop datorer och mobila enheter i landscape-view genom att använda mig utav media queries. Dessutom så har jag gjort massor av mindre ändringar på mobil-sidan för att skapa en mer distinkt användarupplevelse.
+
 - 10/1/2019
 Idag så har jag slutgjort css-designen för mobilsidan genom att designa info-rutan på ett sätt som passar gränssnittet. Jag har också skapat javascript funktionalitet för att ändra den inre HTML-en för texten i inforutan, vilket kommer göra det mycket enklare för mig att implementera alla andra dagars inforuter då jag bara behöver en som jag ändrar på.
 
