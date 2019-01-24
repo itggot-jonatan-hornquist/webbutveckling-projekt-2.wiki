@@ -1,3 +1,6 @@
+- 24/1/2019
+Idag så har jag lagt till i Javascripten funktionen att ändra källan i textrutan i HTML-dokumentet. Dessutom så har jag lagt till en web-font från googlefonts som jag använder i hela sidan. Jag har också ändrat alla elementen i infobox så att de följer ett grid-system som är baserat beroende på fraktioner av viewheight. Jag har också börjat implementera funktionalitet för att aktivera olika funktioner för att stänga infoboxen beroende på width på sidan. Jag hade problem med att få griden på rätt sätt då det var länge sedan jag använde grid senast samt så överskriver jag display av infobox på olika ställen, men jag löste det igenom att skriva om delar av min media query. Nästa gång så ska jag fortsätta men min implementation av ändring av infoboxen beroende på enhetsbredd. 
+
 - 17/1/2019
 Idag så har jag ändrat Javascripten för textbox elementet för att enkelt kunna lägga till och byta bilder på HTML-dokumentet utan att behöva skapa nya textbox element. Jag har också börjat göra sidan mer vänligt för desktop datorer och mobila enheter i landscape-view genom att använda mig utav media queries. Dessutom så har jag gjort massor av mindre ändringar på mobil-sidan för att skapa en mer distinkt användarupplevelse.
 
